@@ -41,7 +41,7 @@
         </p>
         <div class="hero-actions">
           <a class="btn primary" href="#projects">Explore my work <span>→</span></a>
-          <a class="btn secondary" href="mailto:ayaqureshi0206@gmail.com">Let's connect</a>
+          <a class="btn secondary" href="mailto:ayaanqureshi0206@gmail.com">Let's connect</a>
         </div>
         <div class="hero-meta">
           <span>📍 Mumbai, India</span>
@@ -133,12 +133,82 @@
       <div class="section-label">03 / SELECTED WORK</div>
       <div class="projects-head">
         <h2>Projects with a<br><span>purpose.</span></h2>
-        <p>Selected work across AI, distributed systems, cloud, data, web and logic research.</p>
+        <p>Selected work across AI agents, NLP and LLMs, security, distributed systems, cloud, data, web and logic research.</p>
       </div>
 
       <div class="project-list">
         <article class="project featured">
           <div class="project-index">01</div>
+          <div class="project-main">
+            <div class="project-top"><span>AI SECURITY • AGENTS</span><span>Python • FastAPI • Anthropic SDK</span></div>
+            <h3><a class="project-link" href="https://github.com/Ayaanahm/Warden" target="_blank" rel="noopener">Warden</a></h3>
+            <p>Tool-using AI agent runtime with a policy layer built to stop indirect prompt injection: taint tracking, injection detection, secret-leak checks, read-only SQL, a path sandbox and a host allowlist. Cut attack success from 100% to 0% across 12 injection attacks, with human approvals that pause and resume runs.</p>
+            <div class="chips"><span>Prompt Injection</span><span>Taint Tracking</span><span>Human-in-the-loop</span><span>84 Tests</span><span>Docker</span></div>
+          </div>
+          <a class="project-arrow" href="https://github.com/Ayaanahm/Warden" target="_blank" rel="noopener" aria-label="Warden on GitHub">↗</a>
+        </article>
+        <article class="project">
+          <div class="project-index">02</div>
+          <div class="project-main">
+            <div class="project-top"><span>NLP • EXPLAINABLE AI</span><span>Python • PyTorch</span></div>
+            <h3><a class="project-link" href="https://github.com/Ayaanahm/Saboot" target="_blank" rel="noopener">Saboot</a></h3>
+            <p>Hate speech classifier trained on HateXplain that shows the words behind every label (attention, LIME, occlusion and X-MuTeST&#x27;s n-gram method, AAAI 2026). Training on human rationales lifted agreement with annotators from 0.476 to 0.532 token F1 for under one point of accuracy.</p>
+            <div class="chips"><span>HateXplain</span><span>Rationale Supervision</span><span>LIME</span><span>Faithfulness</span><span>Slur Masking</span></div>
+          </div>
+          <a class="project-arrow" href="https://github.com/Ayaanahm/Saboot" target="_blank" rel="noopener" aria-label="Saboot on GitHub">↗</a>
+        </article>
+        <article class="project">
+          <div class="project-index">03</div>
+          <div class="project-main">
+            <div class="project-top"><span>LLM • TOKENIZATION</span><span>Python • PyTorch • HF tokenizers</span></div>
+            <h3><a class="project-link" href="https://github.com/Ayaanahm/Kharcha" target="_blank" rel="noopener">Kharcha</a></h3>
+            <p>Measures the Hindi token tax across 12 Indian languages and traces one cause to GPT-2&#x27;s split rule cutting Hindi at vowel signs. A script-aware BPE matched Google&#x27;s MuRIL, and four mini-GPTs differing only in tokenizer showed it reach 0.649 bits/byte versus 0.870 and 1.214.</p>
+            <div class="chips"><span>BPE</span><span>FLORES-200</span><span>Mini-GPT</span><span>Indian Languages</span><span>Dashboard</span></div>
+          </div>
+          <a class="project-arrow" href="https://github.com/Ayaanahm/Kharcha" target="_blank" rel="noopener" aria-label="Kharcha on GitHub">↗</a>
+        </article>
+        <article class="project">
+          <div class="project-index">04</div>
+          <div class="project-main">
+            <div class="project-top"><span>NLP • CONTINUAL LEARNING</span><span>Python • PyTorch</span></div>
+            <h3><a class="project-link" href="https://github.com/Ayaanahm/Unforget" target="_blank" rel="noopener">Unforget</a></h3>
+            <p>Trains one aspect-based sentiment model on four domains in a row and maps what it forgets, stage by stage. EWC cut forgetting by two-thirds and replay by a third, while final accuracy barely moved: the stability-plasticity trade-off, measured over 3 seeds and two domain orders.</p>
+            <div class="chips"><span>EWC</span><span>Experience Replay</span><span>SemEval-2014</span><span>MAMS</span><span>Accuracy Matrix</span></div>
+          </div>
+          <a class="project-arrow" href="https://github.com/Ayaanahm/Unforget" target="_blank" rel="noopener" aria-label="Unforget on GitHub">↗</a>
+        </article>
+        <article class="project">
+          <div class="project-index">05</div>
+          <div class="project-main">
+            <div class="project-top"><span>CYBERSECURITY • DETECTION</span><span>Python (no dependencies)</span></div>
+            <h3><a class="project-link" href="https://github.com/Ayaanahm/Vigil" target="_blank" rel="noopener">Vigil</a></h3>
+            <p>Suspicious-login detector for SSH and app logs: brute force, password spraying, credential stuffing, impossible travel and low-and-slow attacks, mapped to MITRE ATT&amp;CK, with an explained 0-100 risk score. Caught 116 of 130 attacks at 0.34 false alarms a day on a 5-month held-out simulation.</p>
+            <div class="chips"><span>MITRE ATT&amp;CK</span><span>Risk Scoring</span><span>Loghub OpenSSH</span><span>Live Tail</span><span>26 Tests</span></div>
+          </div>
+          <a class="project-arrow" href="https://github.com/Ayaanahm/Vigil" target="_blank" rel="noopener" aria-label="Vigil on GitHub">↗</a>
+        </article>
+        <article class="project">
+          <div class="project-index">06</div>
+          <div class="project-main">
+            <div class="project-top"><span>DISTRIBUTED SYSTEMS</span><span>Go</span></div>
+            <h3><a class="project-link" href="https://github.com/Ayaanahm/Ringstore" target="_blank" rel="noopener">Ringstore</a></h3>
+            <p>Dynamo-style key-value store built from scratch: consistent hashing, 3-way replication with quorum reads and writes, hybrid logical clocks and a crash-safe write-ahead log. A node killed mid-run lost 0 acknowledged writes; 15,260 writes/s at 11 ms p99 on a 5-node cluster.</p>
+            <div class="chips"><span>Consistent Hashing</span><span>Quorums</span><span>Merkle Anti-entropy</span><span>WAL</span><span>Chaos Tests</span></div>
+          </div>
+          <a class="project-arrow" href="https://github.com/Ayaanahm/Ringstore" target="_blank" rel="noopener" aria-label="Ringstore on GitHub">↗</a>
+        </article>
+        <article class="project">
+          <div class="project-index">07</div>
+          <div class="project-main">
+            <div class="project-top"><span>DOCUMENT AI • BACKEND</span><span>Python • FastAPI • React</span></div>
+            <h3><a class="project-link" href="https://github.com/Ayaanahm/Docsift" target="_blank" rel="noopener">DocSift</a></h3>
+            <p>API that turns PDF, scanned and photographed invoices into structured JSON, with local OCR, learned field scorers and joint total decoding. Fully correct extraction reached 97.8% on unseen layouts (rules baseline 87.8%), with a review page that boxes each field on the page.</p>
+            <div class="chips"><span>OCR</span><span>pdfplumber</span><span>Field Extraction</span><span>66 Tests</span><span>Docker</span></div>
+          </div>
+          <a class="project-arrow" href="https://github.com/Ayaanahm/Docsift" target="_blank" rel="noopener" aria-label="DocSift on GitHub">↗</a>
+        </article>
+        <article class="project">
+          <div class="project-index">08</div>
           <div class="project-main">
             <div class="project-top"><span>AI • RAG SEARCH</span><span>Python • FastAPI • Next.js</span></div>
             <h3><a class="project-link" href="https://github.com/Ayaanahm/NexusRAG" target="_blank" rel="noopener">NexusRAG</a></h3>
@@ -147,9 +217,8 @@
           </div>
           <a class="project-arrow" href="https://github.com/Ayaanahm/NexusRAG" target="_blank" rel="noopener" aria-label="NexusRAG on GitHub">↗</a>
         </article>
-
         <article class="project">
-          <div class="project-index">02</div>
+          <div class="project-index">09</div>
           <div class="project-main">
             <div class="project-top"><span>DISTRIBUTED SYSTEMS</span><span>Go • Kafka • PostgreSQL • Redis</span></div>
             <h3><a class="project-link" href="https://github.com/Ayaanahm/Herald" target="_blank" rel="noopener">Herald</a></h3>
@@ -158,9 +227,8 @@
           </div>
           <a class="project-arrow" href="https://github.com/Ayaanahm/Herald" target="_blank" rel="noopener" aria-label="Herald on GitHub">↗</a>
         </article>
-
         <article class="project">
-          <div class="project-index">03</div>
+          <div class="project-index">10</div>
           <div class="project-main">
             <div class="project-top"><span>OBSERVABILITY • DEVOPS</span><span>Go • Kubernetes • Terraform</span></div>
             <h3><a class="project-link" href="https://github.com/Ayaanahm/TraceWire" target="_blank" rel="noopener">TraceWire</a></h3>
@@ -169,9 +237,8 @@
           </div>
           <a class="project-arrow" href="https://github.com/Ayaanahm/TraceWire" target="_blank" rel="noopener" aria-label="TraceWire on GitHub">↗</a>
         </article>
-
         <article class="project">
-          <div class="project-index">04</div>
+          <div class="project-index">11</div>
           <div class="project-main">
             <div class="project-top"><span>SAAS • CLOUD</span><span>TypeScript • Next.js • AWS</span></div>
             <h3><a class="project-link" href="https://github.com/Ayaanahm/PulseBoard" target="_blank" rel="noopener">PulseBoard</a></h3>
@@ -180,9 +247,8 @@
           </div>
           <a class="project-arrow" href="https://github.com/Ayaanahm/PulseBoard" target="_blank" rel="noopener" aria-label="PulseBoard on GitHub">↗</a>
         </article>
-
         <article class="project">
-          <div class="project-index">05</div>
+          <div class="project-index">12</div>
           <div class="project-main">
             <div class="project-top"><span>AI RECOMMENDATION SYSTEM</span><span>Python • Flask • SQLite</span></div>
             <h3>Neural Nexus</h3>
@@ -191,9 +257,8 @@
           </div>
           <div class="project-arrow">↗</div>
         </article>
-
         <article class="project">
-          <div class="project-index">06</div>
+          <div class="project-index">13</div>
           <div class="project-main">
             <div class="project-top"><span>MACHINE LEARNING • DATA ENGINEERING</span></div>
             <h3>SCOUT</h3>
@@ -202,9 +267,8 @@
           </div>
           <div class="project-arrow">↗</div>
         </article>
-
         <article class="project">
-          <div class="project-index">07</div>
+          <div class="project-index">14</div>
           <div class="project-main">
             <div class="project-top"><span>WEB DEVELOPMENT</span></div>
             <h3>Sportify</h3>
@@ -213,9 +277,8 @@
           </div>
           <div class="project-arrow">↗</div>
         </article>
-
         <article class="project">
-          <div class="project-index">08</div>
+          <div class="project-index">15</div>
           <div class="project-main">
             <div class="project-top"><span>RESEARCH • LOGIC</span></div>
             <h3>Priest & Devil</h3>
